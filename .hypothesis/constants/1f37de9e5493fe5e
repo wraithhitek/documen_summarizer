@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\New folder\src\summarizer.py
+# hypothesis_version: 6.148.3
+
+['AccessDenied', 'Code', 'Error', 'InvalidClientTokenId', 'Message', 'ThrottlingException', 'Unknown', 'ValidationException', 'anthropic_version', 'bedrock-2023-05-31', 'bedrock-runtime', 'body', 'content', 'max_tokens', 'messages', 'role', 'sts', 'temperature', 'text', 'user']

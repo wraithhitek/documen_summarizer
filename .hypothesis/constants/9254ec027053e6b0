@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\New folder\src\config.py
+# hypothesis_version: 6.148.3
+
+['0.5', '1024', 'AWS_REGION', 'BEDROCK_MODEL_ID', 'Config', 'MAX_TOKENS', 'TEMPERATURE', 'us-east-1']
